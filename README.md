@@ -1,5 +1,5 @@
 ## Servidor HTTP (Postman)
-
+## Descrição atividade: eu desenvolvi um servidor backend, e realizei POST e GET via POSTMAN
 ### 1. Requisição GET no Postman
 <img width="702" height="766" alt="image" src="https://github.com/user-attachments/assets/01119419-aa07-40f3-89fe-f1ff3220b49c" />
 
